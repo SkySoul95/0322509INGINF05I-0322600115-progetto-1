@@ -9,7 +9,9 @@ python atm.py 3 --delay 1
 python atm.py 4 --delay 1
 python atm.py 1 --delay 1
 ```
-Ogni comando va in un terminale distinto, non nello stesso terminale. Su Windows usare `py -3` se `python` non è disponibile. Le porte TCP 9101–9104 devono essere libere. Saldo in centesimi. Il token continua a circolare; interrompere tutti i processi con Ctrl+C prima di riavviare. Non avviare due copie dello stesso ATM. Senza `--delay` non viene introdotta latenza artificiale. Per il caso di fondi insufficienti aggiungere `--scenario reject` a tutti i comandi.
+Ogni comando va in un terminale distinto, non nello stesso terminale. Su Windows usare `py -3` se `python` non è disponibile. Le porte TCP 9101–9104 devono essere libere. Saldo in centesimi. Il token continua a circolare; interrompere tutti i processi con Ctrl+C prima di riavviare. Non avviare due copie dello stesso ATM. Per il caso di fondi insufficienti aggiungere `--scenario reject` a tutti i comandi.
+
+I comandi sopra usano **`--delay 1` solo per rendere leggibile la dimostrazione**: ogni nodo attende un secondo prima di inoltrare il token, anche quando non ha transazioni da eseguire. Per l'esecuzione senza attese artificiali, omettere `--delay` da tutti e quattro i comandi oppure usare `--delay 0` (valore predefinito). In questa modalità, un nodo senza richieste inoltra subito il token, salvo il normale tempo di elaborazione e comunicazione TCP. La pausa dimostrativa non interviene nella mutua esclusione, che dipende esclusivamente dal possesso del token.
 
 ## Test automatici
 
@@ -41,4 +43,4 @@ python tools/record_demo.py
 
 ## Pubblicazione
 
-Non è stato pubblicato alcun repository. Per la consegna, caricare codice, README, log e video nel repository personale GitHub (oppure allegare il video a una release). Sostituire il segnaposto nella relazione con il collegamento prima di esportare il PDF definitivo.
+Il [repository GitHub personale](https://github.com/SkySoul95/0322509INGINF05I-0322600115-progetto-1) è pubblico e contiene codice, istruzioni, log, relazione e video dimostrativo. La relazione PDF include il collegamento al repository. Per la consegna utilizzare il PDF aggiornato, mantenendo allineate le versioni pubblicate dei materiali.
