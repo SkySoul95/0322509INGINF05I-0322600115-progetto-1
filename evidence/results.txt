@@ -1,2 +1,4 @@
-demo: PASS; 3 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive
-reject: PASS; 4 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive
+transaction: PASS; 19 casi, inclusi importi non validi e fondi insufficienti
+CLI: PASS; 7 argomenti non validi rifiutati
+demo: PASS; 3 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive; 4 nodi
+reject: PASS; 4 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive; 4 nodi

@@ -1,0 +1,13 @@
+{
+  "video": "video_dimostrativo.mp4",
+  "resolution": "1920x1020",
+  "fps": 15,
+  "duration_seconds": 30,
+  "atm_pids": {
+    "1": 2104,
+    "2": 31352,
+    "3": 18416,
+    "4": 11552
+  },
+  "validation": "demo: PASS; 3 transazioni, saldo finale 400.00 EUR, 17 ricezioni consecutive; 4 nodi"
+}

@@ -1,9 +1,9 @@
-{"time": "2026-12-11T19:51:51.925", "atm": 3, "event": "READY", "port": 9103, "successor": 4}
-{"time": "2026-12-11T19:51:52.176", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 80000, "hop": 2, "tx": 1}
-{"time": "2026-12-11T19:51:52.176", "atm": 3, "event": "TX_BEGIN", "operation": "deposit", "amount": 10000, "balance": 80000, "hop": 2, "tx": 2}
-{"time": "2026-12-11T19:51:52.176", "atm": 3, "event": "TX_END", "result": "OK", "balance": 90000, "hop": 2, "tx": 2}
-{"time": "2026-12-11T19:51:52.297", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 90000, "hop": 3, "tx": 2}
-{"time": "2026-12-11T19:51:52.659", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 6, "tx": 3}
-{"time": "2026-12-11T19:51:52.780", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 40000, "hop": 7, "tx": 3}
-{"time": "2026-12-11T19:51:53.142", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 10, "tx": 4}
-{"time": "2026-12-11T19:51:53.263", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 40000, "hop": 11, "tx": 4}
+{"time": "2026-12-14T12:38:14.756", "atm": 3, "event": "READY", "port": 9103, "successor": 4}
+{"time": "2026-12-14T12:38:15.090", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 80000, "hop": 2, "tx": 1}
+{"time": "2026-12-14T12:38:15.090", "atm": 3, "event": "TX_BEGIN", "operation": "deposit", "amount": 10000, "balance": 80000, "hop": 2, "tx": 2}
+{"time": "2026-12-14T12:38:15.090", "atm": 3, "event": "TX_END", "result": "OK", "balance": 90000, "hop": 2, "tx": 2}
+{"time": "2026-12-14T12:38:15.239", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 90000, "hop": 3, "tx": 2}
+{"time": "2026-12-14T12:38:15.674", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 6, "tx": 3}
+{"time": "2026-12-14T12:38:15.813", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 40000, "hop": 7, "tx": 3}
+{"time": "2026-12-14T12:38:16.217", "atm": 3, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 10, "tx": 4}
+{"time": "2026-12-14T12:38:16.374", "atm": 3, "event": "TOKEN_FORWARD", "successor": 4, "balance": 40000, "hop": 11, "tx": 4}

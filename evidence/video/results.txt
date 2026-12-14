@@ -1,0 +1,1 @@
+demo: PASS; 3 transazioni, saldo finale 400.00 EUR, 17 ricezioni consecutive; 4 nodi

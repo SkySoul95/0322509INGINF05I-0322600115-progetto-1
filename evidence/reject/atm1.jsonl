@@ -1,8 +1,8 @@
-{"time": "2026-12-11T19:51:51.934", "atm": 1, "event": "READY", "port": 9101, "successor": 2}
-{"time": "2026-12-11T19:51:51.934", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 100000, "hop": 0, "tx": 0}
-{"time": "2026-12-11T19:51:52.055", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 100000, "hop": 1, "tx": 0}
-{"time": "2026-12-11T19:51:52.418", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 4, "tx": 3}
-{"time": "2026-12-11T19:51:52.539", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 40000, "hop": 5, "tx": 3}
-{"time": "2026-12-11T19:51:52.901", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 8, "tx": 4}
-{"time": "2026-12-11T19:51:53.021", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 40000, "hop": 9, "tx": 4}
-{"time": "2026-12-11T19:51:53.384", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 12, "tx": 4}
+{"time": "2026-12-14T12:38:14.776", "atm": 1, "event": "READY", "port": 9101, "successor": 2}
+{"time": "2026-12-14T12:38:14.777", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 100000, "hop": 0, "tx": 0}
+{"time": "2026-12-14T12:38:14.927", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 100000, "hop": 1, "tx": 0}
+{"time": "2026-12-14T12:38:15.395", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 4, "tx": 3}
+{"time": "2026-12-14T12:38:15.534", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 40000, "hop": 5, "tx": 3}
+{"time": "2026-12-14T12:38:15.936", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 8, "tx": 4}
+{"time": "2026-12-14T12:38:16.076", "atm": 1, "event": "TOKEN_FORWARD", "successor": 2, "balance": 40000, "hop": 9, "tx": 4}
+{"time": "2026-12-14T12:38:16.496", "atm": 1, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 12, "tx": 4}

@@ -1,0 +1,11 @@
+{"time": "2026-12-14T12:36:56.408", "atm": 4, "event": "READY", "port": 9104, "successor": 1}
+{"time": "2026-12-14T12:37:02.311", "atm": 4, "event": "TOKEN_RECEIVED", "balance": 90000, "hop": 3, "tx": 2}
+{"time": "2026-12-14T12:37:02.311", "atm": 4, "event": "TX_BEGIN", "operation": "withdraw", "amount": 50000, "balance": 90000, "hop": 3, "tx": 3}
+{"time": "2026-12-14T12:37:02.311", "atm": 4, "event": "TX_END", "result": "OK", "balance": 40000, "hop": 3, "tx": 3}
+{"time": "2026-12-14T12:37:03.622", "atm": 4, "event": "TOKEN_FORWARD", "successor": 1, "balance": 40000, "hop": 4, "tx": 3}
+{"time": "2026-12-14T12:37:07.576", "atm": 4, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 7, "tx": 3}
+{"time": "2026-12-14T12:37:08.897", "atm": 4, "event": "TOKEN_FORWARD", "successor": 1, "balance": 40000, "hop": 8, "tx": 3}
+{"time": "2026-12-14T12:37:12.852", "atm": 4, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 11, "tx": 3}
+{"time": "2026-12-14T12:37:14.154", "atm": 4, "event": "TOKEN_FORWARD", "successor": 1, "balance": 40000, "hop": 12, "tx": 3}
+{"time": "2026-12-14T12:37:18.076", "atm": 4, "event": "TOKEN_RECEIVED", "balance": 40000, "hop": 15, "tx": 3}
+{"time": "2026-12-14T12:37:19.378", "atm": 4, "event": "TOKEN_FORWARD", "successor": 1, "balance": 40000, "hop": 16, "tx": 3}
