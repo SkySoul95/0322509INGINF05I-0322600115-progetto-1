@@ -1,0 +1,2 @@
+demo: PASS; 3 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive
+reject: PASS; 4 transazioni, saldo finale 400.00 EUR, 13 ricezioni consecutive
